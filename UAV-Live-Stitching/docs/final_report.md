@@ -2,6 +2,23 @@
 
 GEMM loop reordering + AVX2 SIMD + OpenMP, running entirely on the CPU.
 
+> **OUTDATED — do not cite these numbers (2026-11-28).**
+> 1. The V0–V3 ablation below was methodologically wrong: B was not transposed,
+>    so V0 was already the cache-friendly dot product, V1 read B with stride 128,
+>    and V2 changed the loop order *and* added AVX2 in one step. The kernels now
+>    transpose B once and change exactly one technique per version
+>    (see `docs/architecture.md`).
+> 2. The efficiency column was `speedup_vs_V0 / P` (values up to 1021%); it is
+>    now `T(V3,1t) / T(V3,Pt) / P`.
+> 3. The static panorama was composed with the homography in the wrong
+>    direction (B placed on the wrong side, overlap ghosted). Fixed; the
+>    reprojection-error figures were not affected.
+> 4. Results came from an i7-10700 with looped video of one synthetic image pair.
+>    The reference machine is now the i7-10750H laptop and the input is photos.
+>
+> Current preliminary measurements: `results/benchmark.csv`, `results/benchmark_env.txt`,
+> `results/chart_*.png`. This report must be rewritten in Checkpoint 3.
+
 ## 1. System summary
 
 - **Language/toolchain:** C++17 · GCC 16.2 (MSYS2 UCRT64) · CMake 4.5 · OpenCV 5.0 · OpenMP 5.2.

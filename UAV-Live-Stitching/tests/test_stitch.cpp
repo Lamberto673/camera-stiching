@@ -1,17 +1,20 @@
 #include <opencv2/imgcodecs.hpp>
 #include <opencv2/imgproc.hpp>
 
+#include <cmath>
 #include <cstdio>
 #include <filesystem>
 #include <vector>
 
-#include "config/config.h"
-#include "vision/feature_matcher.h"
-#include "vision/homography.h"
-#include "vision/panorama.h"
-#include "vision/sift_extractor.h"
+#include "vision/stitch_pipeline.h"
 
 using namespace vision;
+
+// Static pair stitching, end to end (SIFT -> match -> RANSAC -> warp+blend),
+// checked against GROUND TRUTH: A and B are two crops of one known scene, so
+// the panorama must reproduce that scene pixel for pixel (up to interpolation).
+// A width-only check is not enough: a homography applied in the wrong
+// direction gives the same width but a ghosted, misplaced image.
 
 namespace {
 
@@ -41,75 +44,85 @@ cv::Mat makeTexture(int w, int h) {
     return img;
 }
 
+// Mean absolute difference (all channels) between pano and truth over their
+// common area.
+double meanAbsDiff(const cv::Mat& pano, const cv::Mat& truth) {
+    const cv::Rect r(0, 0, std::min(pano.cols, truth.cols), std::min(pano.rows, truth.rows));
+    cv::Mat diff;
+    cv::absdiff(pano(r), truth(r), diff);
+    const cv::Scalar m = cv::mean(diff);
+    return (m[0] + m[1] + m[2]) / 3.0;
+}
+
+bool runCase(const char* name, PipelineOptions opt, const cv::Mat& tex,
+             const cv::Mat& imgA, const cv::Mat& imgB, bool save) {
+    StitchPipeline pipe(opt);
+    PairResult r;
+    cv::Mat pano = pipe.stitchPair(imgA, imgB, r);
+    std::printf("[%s] featuresA=%d featuresB=%d matches=%d inliers=%d reprojErr=%.3fpx\n",
+                name, r.featuresA, r.featuresB, r.align.matches, r.align.inliers,
+                r.align.reprojErr);
+
+    bool ok = true;
+    if (!r.ok || pano.empty()) {
+        std::printf("  FAIL: stitching failed (%s)\n", r.align.reason.c_str());
+        return false;
+    }
+    if (r.align.inliers < 10) {
+        std::printf("  FAIL: too few RANSAC inliers (%d)\n", r.align.inliers);
+        ok = false;
+    }
+
+    // H maps B -> A. B is the crop starting at x=300, so H ~ translate(+300, 0).
+    const cv::Mat& H = r.align.H;
+    const double tx = H.at<double>(0, 2) / H.at<double>(2, 2);
+    const double ty = H.at<double>(1, 2) / H.at<double>(2, 2);
+    std::printf("  H translation = (%.2f, %.2f)  expected (300, 0)\n", tx, ty);
+    if (std::fabs(tx - 300.0) > 1.0 || std::fabs(ty) > 1.0) {
+        std::printf("  FAIL: homography maps B to the wrong place\n");
+        ok = false;
+    }
+
+    std::printf("  panorama size = %d x %d (expected 1000 x 700, +-1)\n", pano.cols, pano.rows);
+    if (std::abs(pano.cols - tex.cols) > 1 || std::abs(pano.rows - tex.rows) > 1) {
+        std::printf("  FAIL: unexpected panorama size\n");
+        ok = false;
+    }
+
+    const double mad = meanAbsDiff(pano, tex);
+    std::printf("  mean |pano - ground truth| = %.2f gray levels (limit 3.0)\n", mad);
+    if (mad > 3.0) {
+        std::printf("  FAIL: panorama does not reproduce the scene\n");
+        ok = false;
+    }
+
+    if (save) {
+        std::filesystem::create_directories("results");
+        cv::imwrite("results/stitch_test_pano.jpg", pano);
+    }
+    return ok;
+}
+
 } // namespace
 
 int main() {
-    std::printf("stitch_test (Checkpoint 1, static image stitching)\n");
+    std::printf("stitch_test (static pair vs ground truth)\n");
 
-    // Two overlapping crops of one scene simulate two cameras with ~57% overlap.
+    // Two overlapping crops of one scene: ~57% overlap, B shifted +300 px.
     cv::Mat tex = makeTexture(1000, 700);
     cv::Mat imgA = tex(cv::Rect(0, 0, 700, 700)).clone();
     cv::Mat imgB = tex(cv::Rect(300, 0, 700, 700)).clone();
 
-    cv::Mat gA, gB;
-    cv::cvtColor(imgA, gA, cv::COLOR_BGR2GRAY);
-    cv::cvtColor(imgB, gB, cv::COLOR_BGR2GRAY);
-
-    SiftExtractor sift(config::SIFT_MAX_FEATURES);
-    std::vector<cv::KeyPoint> kpA, kpB;
-    cv::Mat dA, dB;
-    sift.extract(gA, kpA, dA);
-    sift.extract(gB, kpB, dB);
-
-    FeatureMatcher matcher;
-    MatchOptions mo;
-    mo.ratio_threshold = config::RATIO_THRESHOLD;
-    const auto matches = matcher.match(dA, dB, mo);
-
-    std::vector<cv::Point2f> src, dst;
-    for (const auto& m : matches) {
-        src.push_back(kpA[m.queryIdx].pt);
-        dst.push_back(kpB[m.trainIdx].pt);
-    }
-
-    HomographyEstimator he;
-    std::vector<uchar> inlierMask;
-    cv::Mat H = he.estimate(src, dst, inlierMask, config::RANSAC_REPROJ_THRESHOLD);
-    const int inliers = HomographyEstimator::countInliers(inlierMask);
-
-    std::printf("featuresA=%d featuresB=%d matches=%d inliers=%d\n",
-                static_cast<int>(dA.rows), static_cast<int>(dB.rows),
-                static_cast<int>(matches.size()), inliers);
-
     bool ok = true;
-    if (H.empty()) {
-        std::printf("FAIL: homography estimation failed\n");
-        ok = false;
-    }
-    if (inliers < 10) {
-        std::printf("FAIL: too few RANSAC inliers (%d)\n", inliers);
-        ok = false;
-    }
 
-    if (!H.empty()) {
-        PanoramaStitcher stitcher;
-        cv::Mat pano = stitcher.stitch(imgA, imgB, H);
-        std::printf("panorama size = %d x %d (expected ~1000 x 700)\n",
-                    pano.cols, pano.rows);
-        if (pano.empty()) {
-            std::printf("FAIL: empty panorama\n");
-            ok = false;
-        } else if (pano.cols < 600 || pano.cols > 1100) {
-            std::printf("FAIL: unexpected panorama width %d\n", pano.cols);
-            ok = false;
-        } else {
-            // Best-effort artifact export (does not affect pass/fail).
-            std::filesystem::create_directories("results");
-            cv::imwrite("results/stitch_test_pano.jpg", pano);
-            cv::imwrite("results/stitch_test_a.jpg", imgA);
-            cv::imwrite("results/stitch_test_b.jpg", imgB);
-        }
-    }
+    PipelineOptions base;
+    base.matcher = MatcherMode::Baseline;
+    ok &= runCase("BFMatcher", base, tex, imgA, imgB, false);
+
+    PipelineOptions v3;
+    v3.matcher = MatcherMode::Gemm;
+    v3.version = gemm::Version::V3;
+    ok &= runCase("GEMM V3", v3, tex, imgA, imgB, true);
 
     std::printf("%s\n", ok ? "STITCH TEST PASSED" : "STITCH TEST FAILED");
     return ok ? 0 : 1;

@@ -1,6 +1,6 @@
 #pragma once
 
-// Global default configuration for the UAV live-stitching pipeline.
+// Global default configuration for the UAV photo-stitching pipeline.
 // Values here are compile-time defaults; CLI arguments (see main.cpp) can
 // override the most important ones at runtime.
 
@@ -14,20 +14,33 @@ constexpr int   KNN             = 2;        // number of neighbours per query
 constexpr double RANSAC_REPROJ_THRESHOLD = 3.0;   // pixels
 constexpr int    RANSAC_MAX_ITERS         = 2000;
 constexpr double RANSAC_CONFIDENCE        = 0.995;
+constexpr int    MIN_INLIERS              = 10;    // reject weaker alignments
 
 // --- SIFT -----------------------------------------------------------------
-constexpr int SIFT_MAX_FEATURES = 0;        // 0 = OpenCV default
+// 0 = unlimited (OpenCV default). M and N then vary per photo; benchmarks
+// sweep a fixed cap instead, and the demo should pick a cap and report it
+// (CLI: --sift-features N).
+constexpr int SIFT_MAX_FEATURES = 0;
 
-// --- Real-time target (used from Checkpoint 3) ----------------------------
-// Two 15 FPS streams -> one panorama per frame pair -> 15 panoramas/s.
-constexpr double TARGET_FPS = 15.0;          // panoramas per second
-constexpr double TARGET_PROCESS_MS = 1000.0 / TARGET_FPS;  // 66.7 ms
+// --- Photo input ----------------------------------------------------------
+// Phone photos are ~12 MP; downscale to this width before SIFT (0 = off).
+constexpr int MAX_PHOTO_WIDTH = 1600;
+
+// --- Real-time requirement (photo version, CLAUDE.md A6) ------------------
+// n phones, each sending f photos per second -> arrival rate lambda = n*f.
+// Per-photo model (DEFAULT): each arriving photo is stitched into the mosaic,
+//     Tmax = 1 / (n*f).   n = 2, f = 0.5 (one photo every 2 s) -> 1.0 s/photo.
+// (Per-pair model would be Tmax = 1/f = 2.0 s per pair; not used here.)
+constexpr int    NUM_PHONES               = 2;
+constexpr double PHOTOS_PER_SEC_PER_PHONE = 0.5;
+constexpr double ARRIVAL_RATE             = NUM_PHONES * PHOTOS_PER_SEC_PER_PHONE; // photos/s
+constexpr double TARGET_PHOTO_MS          = 1000.0 / ARRIVAL_RATE;                 // 1000 ms
 
 // --- Benchmark defaults ---------------------------------------------------
 constexpr int BENCH_WARMUP      = 3;
 constexpr int BENCH_REPETITIONS = 20;
 
-// --- Live pipeline --------------------------------------------------------
+// --- Display --------------------------------------------------------------
 constexpr int    DISPLAY_WIDTH  = 1280;      // display window width (fit)
 constexpr bool   DEFAULT_DISPLAY = true;     // show live windows
 

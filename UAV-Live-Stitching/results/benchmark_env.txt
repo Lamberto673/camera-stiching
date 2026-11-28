@@ -1,0 +1,10 @@
+date=2026-11-28 22:03:35
+cpu=Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz
+physical_cores=6
+logical_cores=12
+avx2_fma=yes
+compiler=GCC 13.3.0
+kernel_flags=all:  -O3 -fno-math-errno -fopenmp, V0/V1: -fno-tree-vectorize, V2/V3: -mavx2 -mfma -fno-tree-vectorize, OpenCV 4.6.0
+warmup=3
+reps=20
+K=128

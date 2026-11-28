@@ -76,6 +76,10 @@ int main() {
     bool ok = true;
     const gemm::Version versions[] = {gemm::Version::V0, gemm::Version::V1,
                                       gemm::Version::V2, gemm::Version::V3};
+    if (ref.size() < 100) {
+        std::printf("FAIL: too few reference matches to compare\n");
+        ok = false;
+    }
     for (gemm::Version v : versions) {
         const auto custom = matcher.matchGemm(dA, dB, v, mo);
         const auto customSet = matchPairs(custom);
@@ -83,12 +87,13 @@ int main() {
         for (const auto& p : customSet) {
             if (refSet.count(p)) ++inter;
         }
-        const double overlap = refSet.empty()
-                                   ? 0.0
-                                   : 100.0 * double(inter) / double(refSet.size());
-        std::printf("  %s: matches=%zu  overlap with reference=%.2f%%\n",
-                    gemm::version_name(v), custom.size(), overlap);
-        if (overlap < 98.0) ok = false;
+        // recall: share of reference matches we reproduce;
+        // precision: share of our matches that the reference also has.
+        const double recall = refSet.empty() ? 0.0 : 100.0 * double(inter) / double(refSet.size());
+        const double precision = customSet.empty() ? 0.0 : 100.0 * double(inter) / double(customSet.size());
+        std::printf("  %s: matches=%zu  recall=%.2f%% (%zu/%zu)  precision=%.2f%%\n",
+                    gemm::version_name(v), custom.size(), recall, inter, refSet.size(), precision);
+        if (recall < 98.0 || precision < 98.0) ok = false;
     }
 
     std::printf("%s\n", ok ? "MATCHER TEST PASSED" : "MATCHER TEST FAILED");

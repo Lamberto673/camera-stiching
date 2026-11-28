@@ -27,6 +27,9 @@ public:
     std::optional<cv::Mat> latest(TimePoint* ts = nullptr) const;
     std::optional<cv::Mat> latest(TimePoint* ts, std::uint64_t* seq) const;
 
+    // Timestamp + sequence of the latest frame without copying it.
+    bool peek(TimePoint* ts, std::uint64_t* seq) const;
+
     // True if a frame newer than `since` is available.
     bool has_new(TimePoint since) const;
 

@@ -1,9 +1,0 @@
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/uav_core.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/uav_stitch.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/gemm_test.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/matcher_test.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/stitch_test.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/benchmark_gemm.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/test.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/edit_cache.dir
-C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/rebuild_cache.dir

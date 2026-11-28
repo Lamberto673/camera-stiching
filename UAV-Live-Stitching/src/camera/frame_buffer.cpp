@@ -23,6 +23,14 @@ std::optional<cv::Mat> FrameBuffer::latest(TimePoint* ts,
     return frame_.clone();
 }
 
+bool FrameBuffer::peek(TimePoint* ts, std::uint64_t* seq) const {
+    std::lock_guard<std::mutex> lk(mutex_);
+    if (!has_frame_) return false;
+    if (ts) *ts = ts_;
+    if (seq) *seq = sequence_;
+    return true;
+}
+
 bool FrameBuffer::has_new(TimePoint since) const {
     std::lock_guard<std::mutex> lk(mutex_);
     return has_frame_ && ts_ > since;

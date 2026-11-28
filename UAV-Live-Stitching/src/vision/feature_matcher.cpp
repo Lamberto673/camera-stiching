@@ -1,9 +1,18 @@
 #include "vision/feature_matcher.h"
 
+#include <chrono>
 #include <cmath>
+#include <cstring>
 #include <limits>
 
 namespace vision {
+
+namespace {
+using Clock = std::chrono::steady_clock;
+double msSince(Clock::time_point t0) {
+    return std::chrono::duration<double, std::milli>(Clock::now() - t0).count();
+}
+} // namespace
 
 std::vector<cv::DMatch> FeatureMatcher::ratioTest(
     const std::vector<std::vector<cv::DMatch>>& knn_matches,
@@ -21,7 +30,9 @@ std::vector<cv::DMatch> FeatureMatcher::ratioTest(
 
 std::vector<cv::DMatch> FeatureMatcher::match(const cv::Mat& descA,
                                               const cv::Mat& descB,
-                                              const MatchOptions& opt) const {
+                                              const MatchOptions& opt,
+                                              MatchTiming* timing) const {
+    const auto t0 = Clock::now();
     std::vector<cv::DMatch> good;
     if (descA.empty() || descB.empty()) return good;
     if (descA.cols != descB.cols) return good;
@@ -31,13 +42,20 @@ std::vector<cv::DMatch> FeatureMatcher::match(const cv::Mat& descA,
     std::vector<std::vector<cv::DMatch>> knn;
     matcher.knnMatch(descA, descB, knn, opt.knn);
 
-    return ratioTest(knn, opt.ratio_threshold);
+    good = ratioTest(knn, opt.ratio_threshold);
+    if (timing) {
+        *timing = MatchTiming{};
+        timing->total_ms = msSince(t0);
+    }
+    return good;
 }
 
 std::vector<cv::DMatch> FeatureMatcher::matchGemm(const cv::Mat& descA,
                                                   const cv::Mat& descB,
                                                   gemm::Version version,
-                                                  const MatchOptions& opt) const {
+                                                  const MatchOptions& opt,
+                                                  MatchTiming* timing) const {
+    const auto tStart = Clock::now();
     std::vector<cv::DMatch> good;
     if (descA.empty() || descB.empty()) return good;
     if (descA.cols != descB.cols) return good;
@@ -54,14 +72,26 @@ std::vector<cv::DMatch> FeatureMatcher::matchGemm(const cv::Mat& descA,
     const float* B = b.ptr<float>(0);
 
     // D2(i,j) = ||A_i||^2 + ||B_j||^2 - 2*(A*B^T)(i,j)
-    std::vector<float> D2(static_cast<std::size_t>(M) * static_cast<std::size_t>(N));
-    gemm::squared_l2_distance(A, B, D2.data(),
+    const std::size_t need = static_cast<std::size_t>(M) * static_cast<std::size_t>(N);
+    double alloc_ms = 0.0;
+    if (d2Capacity_ < need) {
+        const auto tA = Clock::now();
+        d2_.reset();                                  // free first: no copy, lower peak
+        d2_.reset(new float[need]);
+        std::memset(d2_.get(), 0, need * sizeof(float));  // fault pages in here, not in GEMM
+        d2Capacity_ = need;
+        alloc_ms = msSince(tA);
+    }
+    float* D2 = d2_.get();
+    gemm::DistanceTiming dt;
+    gemm::squared_l2_distance(A, B, D2,
                               static_cast<std::size_t>(M),
                               static_cast<std::size_t>(N),
-                              static_cast<std::size_t>(K), version);
+                              static_cast<std::size_t>(K), version, &dt);
 
     // Nearest neighbour (min D2) + ratio test. Comparing squared distances with
     // a squared threshold is equivalent to the L2 ratio test.
+    const auto tNn = Clock::now();
     const float ratio2 = opt.ratio_threshold * opt.ratio_threshold;
     good.reserve(static_cast<std::size_t>(M));
     for (int i = 0; i < M; ++i) {
@@ -86,6 +116,15 @@ std::vector<cv::DMatch> FeatureMatcher::matchGemm(const cv::Mat& descA,
         if (bestD < ratio2 * secondD) {
             good.emplace_back(i, best, std::sqrt(bestD));
         }
+    }
+
+    if (timing) {
+        timing->alloc_ms     = alloc_ms;
+        timing->transpose_ms = dt.transpose_ms;
+        timing->gemm_ms      = dt.gemm_ms;
+        timing->epilogue_ms  = dt.epilogue_ms;
+        timing->nn_ms        = msSince(tNn);
+        timing->total_ms     = msSince(tStart);
     }
     return good;
 }

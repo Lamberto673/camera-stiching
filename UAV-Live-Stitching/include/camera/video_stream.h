@@ -49,10 +49,17 @@ public:
     bool grab_latest(cv::Mat& out,
                      FrameBuffer::TimePoint* ts = nullptr) const;
     bool has_new(FrameBuffer::TimePoint since) const;
+    // True if a frame not yet consumed is waiting; gives its capture timestamp
+    // without copying it (used to pair the two cameras by time).
+    bool peek_new(FrameBuffer::TimePoint* ts) const;
 
     // Stats -----------------------------------------------------------------
     std::uint64_t frames_received() const;
-    std::uint64_t frames_dropped() const;   // decoded but superseded before read
+    // Frames decoded but replaced by a newer one before the pipeline read them
+    // (latest-frame buffer: by design, bounds latency). Rate = superseded/received.
+    std::uint64_t frames_superseded() const;
+    std::uint64_t frames_dropped() const { return frames_superseded(); }
+    double source_fps() const { return fps_; }  // file: native FPS used for pacing
     bool stale() const;                     // no frame received recently
 
 private:
@@ -61,6 +68,7 @@ private:
     std::string name_;
     VideoSource source_;
     cv::VideoCapture cap_;
+    double fps_ = 0.0;
     FrameBuffer buffer_;
     std::thread thread_;
     std::atomic<bool> running_{false};

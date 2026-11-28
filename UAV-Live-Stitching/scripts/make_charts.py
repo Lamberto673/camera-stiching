@@ -87,39 +87,62 @@ def draw_bars(title, xlabels, series, ylabel, filename, ymax=None):
 
 
 def main():
+    # Columns (benchmark_gemm): version,M,N,K,threads,median_ms,min_ms,max_ms,
+    # gflops,speedup_vs_v0,thread_speedup,efficiency_pct,max_abs_diff_vs_v0
     df = pd.read_csv(CSV)
-    sizes = [64, 128, 256, 500]
+    sizes = sorted(df[df["version"] == "V0"]["M"].unique())
+    v3 = df[df["version"] == "V3"]
+    max_t = int(v3["threads"].max()) if len(v3) else 0
 
-    def speedup(size, ver, threads=None):
+    def row(size, ver, threads=None):
         m = (df["M"] == size) & (df["version"] == ver)
         if threads is not None:
             m &= (df["threads"] == threads)
         r = df[m]
-        return float(r.iloc[0]["speedup"]) if len(r) else 0.0
+        return r.iloc[0] if len(r) else None
+
+    def speedup(size, ver, threads=None):
+        r = row(size, ver, threads)
+        return float(r["speedup_vs_v0"]) if r is not None else 0.0
 
     series1 = {
         "V1 (i-k-j)": [speedup(s, "V1") for s in sizes],
-        "V2 (AVX2)": [speedup(s, "V2") for s in sizes],
-        "V3 (AVX2+OMP 8t)": [speedup(s, "V3", 8) for s in sizes],
+        "V2 (+AVX2)": [speedup(s, "V2") for s in sizes],
+        f"V3 (+OpenMP {max_t}t)": [speedup(s, "V3", max_t) for s in sizes],
     }
-    draw_bars("GEMM speedup vs V0 baseline (K=128, 20 reps, median)",
+    draw_bars("GEMM speedup vs V0 (K=128, median of 20)",
               [str(s) for s in sizes], series1, "speedup (x)",
               os.path.join(RESULTS, "chart_speedup.png"))
 
-    v3 = df[(df["M"] == 500) & (df["version"] == "V3")].sort_values("threads")
-    threads = list(v3["threads"])
-    med = list(v3["median_ms"])
-    base = med[0] if med else 1.0
-    scaling = [base / m for m in med]
-    eff = [100.0 * scaling[i] / threads[i] for i in range(len(threads))]
+    # Contribution of each single step (one technique per step).
+    def step(size, a, b, tb=None):
+        ra, rb = row(size, a), row(size, b, tb)
+        if ra is None or rb is None:
+            return 0.0
+        return float(ra["median_ms"]) / float(rb["median_ms"])
 
-    series2 = {
-        "speedup vs V3@1t": scaling,
-        "parallel efficiency (%)": eff,
+    series_steps = {
+        "V0->V1 (loop order)": [step(s, "V0", "V1") for s in sizes],
+        "V1->V2 (AVX2)": [step(s, "V1", "V2") for s in sizes],
+        f"V2->V3 (OpenMP {max_t}t)": [step(s, "V2", "V3", max_t) for s in sizes],
     }
-    draw_bars("V3 thread scaling (M=N=500, K=128)",
-              [str(t) + "t" for t in threads], series2, "value",
-              os.path.join(RESULTS, "chart_threads.png"), ymax=120)
+    draw_bars("Per-step speedup (each step changes one technique)",
+              [str(s) for s in sizes], series_steps, "speedup (x)",
+              os.path.join(RESULTS, "chart_steps.png"))
+
+    # Thread scaling: S_thread = T(V3,1t)/T(V3,Pt), E = S_thread/P.
+    for size in (500, sizes[-1]):
+        t = v3[v3["M"] == size].sort_values("threads")
+        if t.empty:
+            continue
+        threads = list(t["threads"])
+        series2 = {
+            "speedup vs V3@1t": list(t["thread_speedup"]),
+            "parallel efficiency (%)": list(t["efficiency_pct"]),
+        }
+        draw_bars(f"V3 thread scaling (M=N={size}, K=128)",
+                  [f"{x}t" for x in threads], series2, "value",
+                  os.path.join(RESULTS, f"chart_threads_{size}.png"), ymax=120)
 
 
 if __name__ == "__main__":

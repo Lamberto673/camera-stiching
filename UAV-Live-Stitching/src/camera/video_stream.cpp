@@ -93,6 +93,12 @@ bool VideoStream::start() {
     }
     if (!ok) return false;
 
+    // Files are paced at their native frame rate (they used to be decoded as
+    // fast as possible, ~300 fps, which made input-FPS and drop numbers meaningless).
+    if (source_.type == VideoSource::Type::File) {
+        fps_ = cap_.get(cv::CAP_PROP_FPS);
+        if (!(fps_ > 0.0 && fps_ < 240.0)) fps_ = 15.0;
+    }
     running_ = true;
     thread_ = std::thread(&VideoStream::acquisitionLoop, this);
     return true;
@@ -109,7 +115,17 @@ bool VideoStream::running() const { return running_; }
 const std::string& VideoStream::name() const { return name_; }
 
 void VideoStream::acquisitionLoop() {
+    using Clock = FrameBuffer::Clock;
+    const bool paced = source_.type == VideoSource::Type::File && fps_ > 0.0;
+    const auto period = std::chrono::duration_cast<Clock::duration>(
+        std::chrono::duration<double>(paced ? 1.0 / fps_ : 0.0));
+    auto nextFrame = Clock::now();
     while (running_) {
+        if (paced) {
+            std::this_thread::sleep_until(nextFrame);
+            nextFrame += period;
+            if (Clock::now() - nextFrame > std::chrono::seconds(1)) nextFrame = Clock::now();
+        }
         cv::Mat frame;
         if (cap_.read(frame) && !frame.empty()) {
             frames_received_.fetch_add(1, std::memory_order_relaxed);
@@ -150,11 +166,17 @@ bool VideoStream::has_new(FrameBuffer::TimePoint since) const {
     return buffer_.has_new(since);
 }
 
+bool VideoStream::peek_new(FrameBuffer::TimePoint* ts) const {
+    std::uint64_t seq = 0;
+    if (!buffer_.peek(ts, &seq)) return false;
+    return seq != last_consumed_seq_.load(std::memory_order_relaxed);
+}
+
 std::uint64_t VideoStream::frames_received() const {
     return frames_received_.load(std::memory_order_relaxed);
 }
 
-std::uint64_t VideoStream::frames_dropped() const {
+std::uint64_t VideoStream::frames_superseded() const {
     const std::uint64_t written = frames_written_.load(std::memory_order_relaxed);
     const std::uint64_t consumed = frames_consumed_.load(std::memory_order_relaxed);
     return written > consumed ? written - consumed : 0;

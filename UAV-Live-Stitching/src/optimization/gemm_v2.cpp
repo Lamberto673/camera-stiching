@@ -4,41 +4,31 @@
 
 namespace gemm {
 
-namespace {
-
-// Horizontal sum of an 8-lane __m256.
-inline float hsum256(__m256 v) {
-    __m128 lo = _mm256_castps256_ps128(v);
-    __m128 hi = _mm256_extractf128_ps(v, 1);
-    __m128 s = _mm_add_ps(lo, hi);
-    s = _mm_hadd_ps(s, s);
-    s = _mm_hadd_ps(s, s);
-    return _mm_cvtss_f32(s);
-}
-
-} // namespace
-
-void gemm_nt_v2(const float* A, const float* B, float* S,
-                std::size_t M, std::size_t N, std::size_t K) {
-    // V2: AVX2 SIMD. Vectorizes the reduction over k (the only dimension that
-    // is contiguous for both A and B) using 8-wide fused multiply-add.
-    const std::size_t kvec = K / 8;
+void gemm_v2(const float* A, const float* Bt, float* S,
+             std::size_t M, std::size_t N, std::size_t K) {
+    // V2: V1 (i-k-j) + AVX2 SIMD. Only change vs V1: the stride-1 inner j loop
+    // is processed 8 floats at a time with fused multiply-add:
+    //     S[i, j:j+8] += A[i,k] * Bt[k, j:j+8]
+    // This file is compiled with -mavx2 -mfma; gemm() only calls it after the
+    // runtime cpu_supports_avx2() check.
+    const std::size_t nvec = N - (N % 8);
 
     for (std::size_t i = 0; i < M; ++i) {
         const float* a = A + i * K;
-        for (std::size_t j = 0; j < N; ++j) {
-            const float* b = B + j * K;
-            __m256 acc = _mm256_setzero_ps();
-            for (std::size_t k = 0; k < kvec; ++k) {
-                const __m256 av = _mm256_loadu_ps(a + k * 8);
-                const __m256 bv = _mm256_loadu_ps(b + k * 8);
-                acc = _mm256_fmadd_ps(av, bv, acc);
+        float* s = S + i * N;
+        for (std::size_t j = 0; j < N; ++j) s[j] = 0.0f;
+        for (std::size_t k = 0; k < K; ++k) {
+            const __m256 av = _mm256_set1_ps(a[k]);
+            const float* b = Bt + k * N;
+            std::size_t j = 0;
+            for (; j < nvec; j += 8) {
+                const __m256 sv = _mm256_loadu_ps(s + j);
+                const __m256 bv = _mm256_loadu_ps(b + j);
+                _mm256_storeu_ps(s + j, _mm256_fmadd_ps(av, bv, sv));
             }
-            float sum = hsum256(acc);
-            for (std::size_t k = kvec * 8; k < K; ++k) {
-                sum += a[k] * b[k];
+            for (; j < N; ++j) {          // scalar tail (N not a multiple of 8)
+                s[j] += a[k] * b[j];
             }
-            S[i * N + j] = sum;
         }
     }
 }
