@@ -1,0 +1,1407 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26300 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Program used to build from build.ninja files."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ninja-build"
+      - "ninja"
+      - "samu"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/msys64/ucrt64/sbin/"
+      - "C:/Users/USER/msys64/ucrt64/"
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/ninja-build.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/ninja-build.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/ninja-build"
+      - "C:/Users/USER/msys64/ucrt64/bin/ninja.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/ninja.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icx"
+      - "clang++"
+      - "dpclang++"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/c++.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/c++.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Users/USER/msys64/ucrt64/bin/c++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/4.5.1/CompilerIdCXX/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/ar.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/ar.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/ranlib.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/ranlib.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/strip.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/strip.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/ld.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/ld.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/nm.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/nm.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/objdump.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/objdump.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/objcopy.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/objcopy.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/readelf.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/readelf.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/dlltool.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/dlltool.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/addr2line.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/addr2line.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/tapi.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/tapi.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/tapi"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/tapi.com"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/tapi.exe"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/tapi"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar-16.2.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar-16.2.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar-16.2"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar-16.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar-16.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar-16"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar16.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar16.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar16"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ar.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/gcc-ar.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib-16.2"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib-16.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib-16.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib-16"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib16.com"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib16.exe"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib16"
+      - "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/gcc-ranlib.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake:169 (enable_language)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windres"
+      - "windres"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/msys64/ucrt64/sbin/"
+      - "C:/Users/USER/msys64/ucrt64/"
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/Documents/UAV-Live-Stitching/UAV-Live-Stitching/"
+      - "C:/Users/USER/msys64/usr/local/bin/"
+      - "C:/Users/USER/msys64/usr/local/sbin/"
+      - "C:/Users/USER/msys64/usr/local/"
+      - "C:/Users/USER/msys64/usr/bin/"
+      - "C:/Users/USER/msys64/usr/sbin/"
+      - "C:/Users/USER/msys64/usr/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files (x86)/uav_live_stitching/bin/"
+      - "C:/Program Files (x86)/uav_live_stitching/sbin/"
+      - "C:/Program Files (x86)/uav_live_stitching/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/bin/windres.com"
+    found: "C:/Users/USER/msys64/ucrt64/bin/windres.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/uav_live_stitching"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Users/USER/msys64/usr/local"
+        - "C:/Users/USER/msys64/usr"
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/USER/msys64/ucrt64"
+        - "C:/Program Files (x86)/uav_live_stitching"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-053nr9"
+      binary: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-053nr9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-053nr9'
+        
+        Run Build Command(s): C:/Users/USER/msys64/ucrt64/bin/ninja.exe -v cmTC_14947
+        [1/2] C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,c++,ada,fortran,lto,objc,obj-c++,jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.0 (Rev7, Built by MSYS2 project) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_14947.dir/'
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_14947.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\USER\\msys64\\tmp\\ccEQT6u4.s
+        GNU C++20 (Rev7, Built by MSYS2 project) version 16.2.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0"
+        ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32"
+        ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward"
+        ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"
+        ignoring nonexistent directory "C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/local/include"
+        ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"
+        ignoring nonexistent directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed
+         C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/include
+        End of search list.
+        Compiler executable checksum: 2c9f525242d4629fc574be603938ef7f
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_14947.dir/'
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\USER\\msys64\\tmp\\ccEQT6u4.s
+        GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
+        COMPILER_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_14947.exe -Wl,--out-implib,libcmTC_14947.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        Using built-in specs.
+        COLLECT_GCC=C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe
+        COLLECT_LTO_WRAPPER=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,c++,ada,fortran,lto,objc,obj-c++,jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.0 (Rev7, Built by MSYS2 project) 
+        COMPILER_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_14947.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_14947.'
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccZ8gyOa.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_14947.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_14947.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        collect2 version 16.2.0
+        C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccZ8gyOa.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_14947.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_14947.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        GNU ld (GNU Binutils) 2.47.20260726
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_14947.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_14947.'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0]
+          add: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32]
+          add: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward]
+          add: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+          add: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+          add: [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/include]
+        end of search list found
+        collapse include dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0] ==> [C:/Users/USER/msys64/ucrt64/include/c++/16.2.0]
+        collapse include dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32] ==> [C:/Users/USER/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32]
+        collapse include dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward] ==> [C:/Users/USER/msys64/ucrt64/include/c++/16.2.0/backward]
+        collapse include dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        collapse include dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        collapse include dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/include] ==> [C:/Users/USER/msys64/ucrt64/include]
+        implicit include dirs: [C:/Users/USER/msys64/ucrt64/include/c++/16.2.0;C:/Users/USER/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32;C:/Users/USER/msys64/ucrt64/include/c++/16.2.0/backward;C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include;C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed;C:/Users/USER/msys64/ucrt64/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-053nr9']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/Users/USER/msys64/ucrt64/bin/ninja.exe -v cmTC_14947]
+        ignore line: [[1/2] C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c c++ ada fortran lto objc obj-c++ jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7  Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.0 (Rev7  Built by MSYS2 project) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_14947.dir/']
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_14947.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\USER\\msys64\\tmp\\ccEQT6u4.s]
+        ignore line: [GNU C++20 (Rev7  Built by MSYS2 project) version 16.2.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0"]
+        ignore line: [ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward"]
+        ignore line: [ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"]
+        ignore line: [ignoring nonexistent directory "C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/local/include"]
+        ignore line: [ignoring duplicate directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "C:/Users/USER/msys64/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0]
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32]
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward]
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 2c9f525242d4629fc574be603938ef7f]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_14947.dir/']
+        ignore line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\USER\\msys64\\tmp\\ccEQT6u4.s]
+        ignore line: [GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
+        ignore line: [COMPILER_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_14947.exe -Wl --out-implib libcmTC_14947.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c c++ ada fortran lto objc obj-c++ jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7  Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.0 (Rev7  Built by MSYS2 project) ]
+        ignore line: [COMPILER_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_14947.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_14947.']
+        link line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccZ8gyOa.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_14947.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_14947.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll] ==> skip value of -plugin
+          arg [-plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccZ8gyOa.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [--sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_14947.exe] ==> skip value of -o
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o]
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_14947.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o] ==> obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o]
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        ignore line: [collect2 version 16.2.0]
+        link line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccZ8gyOa.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_14947.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_14947.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe]
+        link line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccZ8gyOa.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_14947.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_14947.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccZ8gyOa.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_14947.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_14947.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_14947.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        linker tool for 'CXX': C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/bin/ld.exe -m;i386pep
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> [C:/Users/USER/msys64/ucrt64/lib/crt2.o]
+        collapse obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+        collapse obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o] ==> [C:/Users/USER/msys64/ucrt64/lib/default-manifest.o]
+        collapse obj [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> [C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib] ==> [C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        implicit libs: [stdc++;mingw32;gcc_s;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc_s;gcc;mingwex;kernel32]
+        implicit objs: [C:/Users/USER/msys64/ucrt64/lib/crt2.o;C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o;C:/Users/USER/msys64/ucrt64/lib/default-manifest.o;C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        implicit dirs: [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0;C:/Users/USER/msys64/ucrt64/lib/gcc;C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib;C:/Users/USER/msys64/ucrt64/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/bin/ld.exe" "-v"
+      GNU ld (GNU Binutils) 2.47.20260726
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:29 (find_package)"
+    name: "OpenCV"
+    components:
+      -
+        name: "core"
+        required: true
+        found: true
+      -
+        name: "imgproc"
+        required: true
+        found: true
+      -
+        name: "features"
+        required: true
+        found: true
+      -
+        name: "geometry"
+        required: true
+        found: true
+      -
+        name: "highgui"
+        required: true
+        found: true
+      -
+        name: "videoio"
+        required: true
+        found: true
+      -
+        name: "imgcodecs"
+        required: true
+        found: true
+    configs:
+      -
+        filename: "OpenCV.cps"
+        kind: "cps"
+      -
+        filename: "opencv.cps"
+        kind: "cps"
+      -
+        filename: "OpenCVConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "opencv-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "OpenCV"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/pkgRedirects/OpenCVConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/pkgRedirects/opencv-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/pkgRedirects/lib/cps/OpenCV.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/pkgRedirects/lib/cps/opencv.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/pkgRedirects/share/cps/OpenCV.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/pkgRedirects/share/cps/opencv.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/msys64/ucrt64/OpenCVConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/msys64/ucrt64/opencv-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/msys64/ucrt64/lib/cps/OpenCV.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/msys64/ucrt64/lib/cps/opencv.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/msys64/ucrt64/share/cps/OpenCV.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/USER/msys64/ucrt64/share/cps/opencv.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "C:/Users/USER/msys64/ucrt64/lib/cmake/opencv5/OpenCVConfig.cmake"
+      mode: "config"
+      version: "5.0.0"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - " "
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/uav_live_stitching"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Users/USER/msys64/usr/local"
+        - "C:/Users/USER/msys64/usr"
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/USER/msys64/ucrt64"
+        - "C:/Program Files (x86)/uav_live_stitching"
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:335 (try_compile)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:643 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:23 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-vr2ddk"
+      binary: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-vr2ddk"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libstdc++.modules.json"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-vr2ddk'
+        
+        Run Build Command(s): C:/Users/USER/msys64/ucrt64/bin/ninja.exe -v cmTC_35893
+        [1/2] C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe   -fopenmp -std=c++17 -o CMakeFiles/cmTC_35893.dir/OpenMPTryFlag.cpp.obj -c C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-vr2ddk/OpenMPTryFlag.cpp
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe -fopenmp -v CMakeFiles/cmTC_35893.dir/OpenMPTryFlag.cpp.obj -o cmTC_35893.exe -Wl,--out-implib,libcmTC_35893.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        Using built-in specs.
+        COLLECT_GCC=C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe
+        COLLECT_LTO_WRAPPER=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,c++,ada,fortran,lto,objc,obj-c++,jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.0 (Rev7, Built by MSYS2 project) 
+        COMPILER_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/
+        Reading specs from C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libgomp.spec
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_35893.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-mthreads' '-pthread' '-dumpdir' 'cmTC_35893.'
+         C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccnHXW1Z.res -plugin-opt=-pass-through=-lmingwthrd -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingwthrd -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_35893.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib CMakeFiles/cmTC_35893.dir/OpenMPTryFlag.cpp.obj --out-implib libcmTC_35893.dll.a --major-image-version 0 --minor-image-version 0 -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -lstdc++ -lgomp -lmingwthrd -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingwthrd -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_35893.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-mthreads' '-pthread' '-dumpdir' 'cmTC_35893.'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:380 (message)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:643 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:23 (find_package)"
+    message: |
+      Parsed CXX OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: 'C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-vr2ddk']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/Users/USER/msys64/ucrt64/bin/ninja.exe -v cmTC_35893]
+        ignore line: [[1/2] C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe   -fopenmp -std=c++17 -o CMakeFiles/cmTC_35893.dir/OpenMPTryFlag.cpp.obj -c C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-vr2ddk/OpenMPTryFlag.cpp]
+        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe -fopenmp -v CMakeFiles/cmTC_35893.dir/OpenMPTryFlag.cpp.obj -o cmTC_35893.exe -Wl --out-implib libcmTC_35893.dll.a -Wl --major-image-version 0 --minor-image-version 0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c c++ ada fortran lto objc obj-c++ jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7  Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.0 (Rev7  Built by MSYS2 project) ]
+        ignore line: [COMPILER_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/]
+        ignore line: [Reading specs from C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libgomp.spec]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_35893.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-mthreads' '-pthread' '-dumpdir' 'cmTC_35893.']
+        link line: [ C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccnHXW1Z.res -plugin-opt=-pass-through=-lmingwthrd -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingwthrd -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_35893.exe C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib CMakeFiles/cmTC_35893.dir/OpenMPTryFlag.cpp.obj --out-implib libcmTC_35893.dll.a --major-image-version 0 --minor-image-version 0 -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -lstdc++ -lgomp -lmingwthrd -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingwthrd -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll] ==> skip value of -plugin
+          arg [-plugin-opt=C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\USER\\msys64\\tmp\\ccnHXW1Z.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwthrd] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwthrd] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [--sysroot=C:/Users/USER/msys64/ucrt64/bin/../../ucrt64] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_35893.exe] ==> skip value of -o
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..]
+          arg [-LC:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib] ==> dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib]
+          arg [CMakeFiles/cmTC_35893.dir/OpenMPTryFlag.cpp.obj] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_35893.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lgdi32] ==> lib [gdi32]
+          arg [-lwinspool] ==> lib [winspool]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-lole32] ==> lib [ole32]
+          arg [-loleaut32] ==> lib [oleaut32]
+          arg [-luuid] ==> lib [uuid]
+          arg [-lcomdlg32] ==> lib [comdlg32]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lgomp] ==> lib [gomp]
+          arg [-lmingwthrd] ==> lib [mingwthrd]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingwthrd] ==> lib [mingwthrd]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc] ==> [C:/Users/USER/msys64/ucrt64/lib/gcc]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> [C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib/../lib] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib] ==> [C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        collapse library dir [C:/Users/USER/msys64/ucrt64/bin/../../ucrt64/lib] ==> [C:/Users/USER/msys64/ucrt64/lib]
+        implicit libs: [kernel32;user32;gdi32;winspool;shell32;ole32;oleaut32;uuid;comdlg32;advapi32;stdc++;gomp;mingwthrd;mingw32;gcc_s;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingwthrd;mingw32;gcc_s;gcc;mingwex;kernel32]
+        implicit objs: []
+        implicit dirs: [C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0;C:/Users/USER/msys64/ucrt64/lib/gcc;C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib;C:/Users/USER/msys64/ucrt64/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:398 (find_library)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:643 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:23 (find_package)"
+    mode: "library"
+    variable: "OpenMP_gomp_LIBRARY"
+    description: "Path to the gomp library for OpenMP"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gomp"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/"
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/"
+      - "C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib/"
+      - "C:/Users/USER/msys64/ucrt64/lib/"
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/msys64/usr/local/bin/"
+      - "C:/Users/USER/msys64/usr/bin/"
+      - "C:/Users/USER/msys64/opt/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Users/USER/msys64/usr/local/lib/"
+      - "C:/Users/USER/msys64/usr/local/"
+      - "C:/Users/USER/msys64/usr/lib/"
+      - "C:/Users/USER/msys64/usr/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/"
+      - "C:/Users/USER/msys64/ucrt64/lib/"
+      - "C:/Users/USER/msys64/ucrt64/"
+      - "C:/Program Files (x86)/uav_live_stitching/lib/"
+      - "C:/Program Files (x86)/uav_live_stitching/"
+      - "C:/Program Files (x86)/uav_live_stitching/bin/"
+      - "/bin/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/"
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/"
+      - "C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib/"
+    found: "C:/Users/USER/msys64/ucrt64/lib/libgomp.dll.a"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\USER\\msys64\\usr\\local\\bin"
+        - "C:\\Users\\USER\\msys64\\usr\\bin"
+        - "C:\\Users\\USER\\msys64\\usr\\bin"
+        - "C:\\Users\\USER\\msys64\\opt\\bin"
+        - "C:\\Windows\\System32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/uav_live_stitching"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Users/USER/msys64/usr/local"
+        - "C:/Users/USER/msys64/usr"
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/USER/msys64/ucrt64"
+        - "C:/Program Files (x86)/uav_live_stitching"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/uav_live_stitching/bin"
+        - "C:/Users/USER/msys64/ucrt64/bin"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:398 (find_library)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:643 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:23 (find_package)"
+    mode: "library"
+    variable: "OpenMP_mingwthrd_LIBRARY"
+    description: "Path to the mingwthrd library for OpenMP"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mingwthrd"
+    candidate_directories:
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/"
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/"
+      - "C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib/"
+      - "C:/Users/USER/msys64/ucrt64/lib/"
+      - "C:/Users/USER/msys64/ucrt64/bin/"
+      - "C:/Users/USER/msys64/usr/local/bin/"
+      - "C:/Users/USER/msys64/usr/bin/"
+      - "C:/Users/USER/msys64/opt/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Users/USER/msys64/usr/local/lib/"
+      - "C:/Users/USER/msys64/usr/local/"
+      - "C:/Users/USER/msys64/usr/lib/"
+      - "C:/Users/USER/msys64/usr/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/"
+      - "C:/Users/USER/msys64/ucrt64/lib/"
+      - "C:/Users/USER/msys64/ucrt64/"
+      - "C:/Program Files (x86)/uav_live_stitching/lib/"
+      - "C:/Program Files (x86)/uav_live_stitching/"
+      - "C:/Program Files (x86)/uav_live_stitching/bin/"
+      - "/bin/"
+    searched_directories:
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/"
+      - "C:/Users/USER/msys64/ucrt64/lib/gcc/"
+      - "C:/Users/USER/msys64/ucrt64/x86_64-w64-mingw32/lib/"
+    found: "C:/Users/USER/msys64/ucrt64/lib/libmingwthrd.a"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Users/USER/msys64/ucrt64"
+      ENV{PATH}:
+        - "C:\\Users\\USER\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\USER\\msys64\\usr\\local\\bin"
+        - "C:\\Users\\USER\\msys64\\usr\\bin"
+        - "C:\\Users\\USER\\msys64\\usr\\bin"
+        - "C:\\Users\\USER\\msys64\\opt\\bin"
+        - "C:\\Windows\\System32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/uav_live_stitching"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Users/USER/msys64/usr/local"
+        - "C:/Users/USER/msys64/usr"
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/USER/msys64/ucrt64"
+        - "C:/Program Files (x86)/uav_live_stitching"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/uav_live_stitching/bin"
+        - "C:/Users/USER/msys64/ucrt64/bin"
+        - "/bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:577 (try_compile)"
+      - "C:/Users/USER/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake:717 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:23 (find_package)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-u5hr88"
+      binary: "C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-u5hr88"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/Users/USER/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libstdc++.modules.json"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-u5hr88'
+        
+        Run Build Command(s): C:/Users/USER/msys64/ucrt64/bin/ninja.exe -v cmTC_935e8
+        [1/2] C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe   -fopenmp -std=c++17 -o CMakeFiles/cmTC_935e8.dir/OpenMPCheckVersion.cpp.obj -c C:/Users/USER/Documents/UAV-Live-Stitching/build/CMakeFiles/CMakeScratch/TryCompile-u5hr88/OpenMPCheckVersion.cpp
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Users\\USER\\msys64\\ucrt64\\bin\\c++.exe -fopenmp  CMakeFiles/cmTC_935e8.dir/OpenMPCheckVersion.cpp.obj -o cmTC_935e8.exe -Wl,--out-implib,libcmTC_935e8.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+...
