@@ -1,0 +1,13 @@
+Live mode: cam1=cam1 cam2=cam2 version=V3 matcher=gemm (press q to quit)
+[live] outFps=3.2 lat=315.2ms inFps=309/301 drop=384/375 err=0.50px
+[live] outFps=3.4 lat=309.5ms inFps=316/310 drop=755/739 err=0.52px
+[live] outFps=3.4 lat=304.3ms inFps=315/315 drop=1125/1109 err=0.45px
+[live] outFps=3.2 lat=306.1ms inFps=317/316 drop=1515/1498 err=0.42px
+[live] outFps=3.3 lat=305.1ms inFps=315/311 drop=1893/1872 err=0.40px
+[live] outFps=3.3 lat=305.1ms inFps=317/321 drop=2277/2261 err=0.49px
+[live] outFps=3.3 lat=302.4ms inFps=317/318 drop=2653/2638 err=0.51px
+[live] outFps=2.9 lat=319.8ms inFps=281/278 drop=3039/3020 err=0.50px
+[live] outFps=2.7 lat=331.6ms inFps=284/280 drop=3348/3325 err=0.46px
+[live] outFps=3.1 lat=327.7ms inFps=301/300 drop=3732/3708 err=0.50px
+[live] outFps=3.3 lat=318.7ms inFps=307/305 drop=4102/4076 err=0.20px
+[live] outFps=3.3 lat=311.9ms inFps=318/308 drop=4483/4444 err=0.43px

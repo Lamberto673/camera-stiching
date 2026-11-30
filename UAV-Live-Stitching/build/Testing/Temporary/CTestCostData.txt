@@ -1,0 +1,4 @@
+gemm_test 3 4.15765
+stitch_test 3 4.62736
+matcher_test 2 11.6608
+---
