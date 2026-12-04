@@ -1,0 +1,3 @@
+idx,phone,file,camera,captured_local,arrived_local,orig_w,orig_h,w,h,features,attempts,matched_with,matches,inliers,reproj_err_px,decode_ms,resize_ms,acquire_ms,queue_ms,sift_ms,match_ms,gemm_ms,ransac_ms,compose_ms,process_ms,e2e_ms,capture_to_mosaic_ms,backlog_after,version,matcher,status
+0,2,WIN_20261128_23_38_18_Pro.jpg,"",2026-11-28 23:38:18.830,2026-11-28 23:38:18.726,1280,720,1280,720,1623,0,-1,0,0,-1,18.8046,0.000826,457.219,14.2045,197.858,0,0,0,3.28031,201.498,672.921,569.318,0,V0,gemm,reference
+1,1,20261128_233740.jpg,"samsung SM-G996B",2026-11-28 23:37:40.000,2026-11-28 23:39:21.091,3648,2736,1600,1200,1546,1,0,88,23,0.821054,292.447,10.9761,3036.52,30.1784,350.497,302.199,297.511,8.29125,8.10224,669.768,3736.47,104828,0,V0,gemm,added

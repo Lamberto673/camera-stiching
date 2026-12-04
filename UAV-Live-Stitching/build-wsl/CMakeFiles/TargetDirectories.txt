@@ -1,0 +1,11 @@
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/uav_core.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/uav_stitch.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/gemm_test.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/matcher_test.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/stitch_test.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/mosaic_test.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/photo_source_test.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/benchmark_gemm.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/test.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/CMakeFiles/rebuild_cache.dir

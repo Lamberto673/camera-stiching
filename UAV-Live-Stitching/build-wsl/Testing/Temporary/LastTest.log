@@ -1,0 +1,329 @@
+Start testing: Nov 28 23:21 WIB
+----------------------------------------------------------
+1/6 Testing: gemm_test
+1/6 Test: gemm_test
+Command: "/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/gemm_test"
+Directory: /mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl
+"gemm_test" start time: Nov 28 23:21 WIB
+Output:
+----------------------------------------------------------
+gemm_test (V0-V3 on transposed B)
+cpu=Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz
+physical_cores=6
+logical_cores=12
+avx2_fma=yes
+compiler=GCC 13.3.0
+kernel_flags=all:  -O3 -fno-math-errno -fopenmp, V0/V1: -fno-tree-vectorize, V2/V3: -mavx2 -mfma -fno-tree-vectorize, OpenCV 4.6.0
+  transpose N=37 K=128  PASS
+  dispatch: hardware AVX2+FMA=yes -> V2/V3 use AVX2 kernels
+  V0 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=3.815e-06  PASS
+  V1 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=3.815e-06  PASS
+  V2 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=4.768e-06  PASS
+  V3 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=4.768e-06  PASS
+  V3 gemm       M=  64 N=  64 K=128 thr= 2  max_abs_err=4.768e-06  PASS
+  V3 gemm       M=  64 N=  64 K=128 thr= 6  max_abs_err=4.768e-06  PASS
+  V0 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V1 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V2 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 128 N= 128 K=128 thr= 2  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 128 N= 128 K=128 thr= 6  max_abs_err=6.676e-06  PASS
+  V0 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V1 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V2 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 256 N= 256 K=128 thr= 2  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 256 N= 256 K=128 thr= 6  max_abs_err=6.676e-06  PASS
+  V0 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.583e-06  PASS
+  V1 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.583e-06  PASS
+  V2 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.106e-06  PASS
+  V3 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.106e-06  PASS
+  V3 gemm       M= 500 N= 500 K=128 thr= 2  max_abs_err=8.106e-06  PASS
+  V3 gemm       M= 500 N= 500 K=128 thr= 6  max_abs_err=8.106e-06  PASS
+  V0 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=6.437e-06  PASS
+  V1 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=6.437e-06  PASS
+  V2 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V3 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V3 gemm       M=  37 N=1001 K=128 thr= 2  max_abs_err=5.722e-06  PASS
+  V3 gemm       M=  37 N=1001 K=128 thr= 6  max_abs_err=5.722e-06  PASS
+  V0 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V1 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V2 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=4.768e-06  PASS
+  V3 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=4.768e-06  PASS
+  V3 gemm       M=1000 N=  13 K=128 thr= 2  max_abs_err=4.768e-06  PASS
+  V3 gemm       M=1000 N=  13 K=128 thr= 6  max_abs_err=4.768e-06  PASS
+  V0 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.815e-06  PASS
+  V1 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.815e-06  PASS
+  V2 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.338e-06  PASS
+  V3 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.338e-06  PASS
+  V3 gemm       M=  50 N=  77 K=100 thr= 2  max_abs_err=3.338e-06  PASS
+  V3 gemm       M=  50 N=  77 K=100 thr= 6  max_abs_err=3.338e-06  PASS
+  V0 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V1 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V2 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V3 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V3 gemm       M=   1 N=   1 K=128 thr= 2  max_abs_err=0.000e+00  PASS
+  V3 gemm       M=   1 N=   1 K=128 thr= 6  max_abs_err=0.000e+00  PASS
+  V0 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V1 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V2 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V3 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V0 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V1 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V2 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V3 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V0 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V1 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V2 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V3 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V0 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V1 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V2 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V3 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V0 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.530e-05  PASS
+  V1 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.530e-05  PASS
+  V2 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.776e-05  PASS
+  V3 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.776e-05  PASS
+  V0 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V1 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V2 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V3 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V0 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V1 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V2 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V3 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V0 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+  V1 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+  V2 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+  V3 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+ALL TESTS PASSED
+<end of output>
+Test time =   0.47 sec
+----------------------------------------------------------
+Test Passed.
+"gemm_test" end time: Nov 28 23:21 WIB
+"gemm_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: gemm_test_no_avx2
+2/6 Test: gemm_test_no_avx2
+Command: "/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/gemm_test"
+Directory: /mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl
+"gemm_test_no_avx2" start time: Nov 28 23:21 WIB
+Output:
+----------------------------------------------------------
+gemm_test (V0-V3 on transposed B)
+cpu=Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz
+physical_cores=6
+logical_cores=12
+avx2_fma=yes (DISABLED by UAV_DISABLE_AVX2 -> V2/V3 use the V1 fallback)
+compiler=GCC 13.3.0
+kernel_flags=all:  -O3 -fno-math-errno -fopenmp, V0/V1: -fno-tree-vectorize, V2/V3: -mavx2 -mfma -fno-tree-vectorize, OpenCV 4.6.0
+  transpose N=37 K=128  PASS
+  dispatch: UAV_DISABLE_AVX2 set -> cpu_supports_avx2()=false  PASS
+  V0 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=3.815e-06  PASS
+  V1 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=3.815e-06  PASS
+  V2 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=3.815e-06  PASS
+  V3 gemm       M=  64 N=  64 K=128 thr= 1  max_abs_err=3.815e-06  PASS
+  V3 gemm       M=  64 N=  64 K=128 thr= 2  max_abs_err=3.815e-06  PASS
+  V3 gemm       M=  64 N=  64 K=128 thr= 6  max_abs_err=3.815e-06  PASS
+  V0 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V1 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V2 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 128 N= 128 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 128 N= 128 K=128 thr= 2  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 128 N= 128 K=128 thr= 6  max_abs_err=6.676e-06  PASS
+  V0 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V1 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V2 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 256 N= 256 K=128 thr= 1  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 256 N= 256 K=128 thr= 2  max_abs_err=6.676e-06  PASS
+  V3 gemm       M= 256 N= 256 K=128 thr= 6  max_abs_err=6.676e-06  PASS
+  V0 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.583e-06  PASS
+  V1 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.583e-06  PASS
+  V2 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.583e-06  PASS
+  V3 gemm       M= 500 N= 500 K=128 thr= 1  max_abs_err=8.583e-06  PASS
+  V3 gemm       M= 500 N= 500 K=128 thr= 2  max_abs_err=8.583e-06  PASS
+  V3 gemm       M= 500 N= 500 K=128 thr= 6  max_abs_err=8.583e-06  PASS
+  V0 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=6.437e-06  PASS
+  V1 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=6.437e-06  PASS
+  V2 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=6.437e-06  PASS
+  V3 gemm       M=  37 N=1001 K=128 thr= 1  max_abs_err=6.437e-06  PASS
+  V3 gemm       M=  37 N=1001 K=128 thr= 2  max_abs_err=6.437e-06  PASS
+  V3 gemm       M=  37 N=1001 K=128 thr= 6  max_abs_err=6.437e-06  PASS
+  V0 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V1 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V2 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V3 gemm       M=1000 N=  13 K=128 thr= 1  max_abs_err=5.722e-06  PASS
+  V3 gemm       M=1000 N=  13 K=128 thr= 2  max_abs_err=5.722e-06  PASS
+  V3 gemm       M=1000 N=  13 K=128 thr= 6  max_abs_err=5.722e-06  PASS
+  V0 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.815e-06  PASS
+  V1 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.815e-06  PASS
+  V2 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.815e-06  PASS
+  V3 gemm       M=  50 N=  77 K=100 thr= 1  max_abs_err=3.815e-06  PASS
+  V3 gemm       M=  50 N=  77 K=100 thr= 2  max_abs_err=3.815e-06  PASS
+  V3 gemm       M=  50 N=  77 K=100 thr= 6  max_abs_err=3.815e-06  PASS
+  V0 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V1 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V2 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V3 gemm       M=   1 N=   1 K=128 thr= 1  max_abs_err=0.000e+00  PASS
+  V3 gemm       M=   1 N=   1 K=128 thr= 2  max_abs_err=0.000e+00  PASS
+  V3 gemm       M=   1 N=   1 K=128 thr= 6  max_abs_err=0.000e+00  PASS
+  V0 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V1 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V2 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V3 squared_l2 M=  64 N=  64 K=128         max_abs_err=4.352e-05  PASS
+  V0 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V1 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V2 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V3 squared_l2 M= 128 N= 128 K=128         max_abs_err=4.974e-05  PASS
+  V0 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V1 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V2 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V3 squared_l2 M= 256 N= 256 K=128         max_abs_err=4.974e-05  PASS
+  V0 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V1 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V2 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V3 squared_l2 M= 500 N= 500 K=128         max_abs_err=5.405e-05  PASS
+  V0 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.530e-05  PASS
+  V1 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.530e-05  PASS
+  V2 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.530e-05  PASS
+  V3 squared_l2 M=  37 N=1001 K=128         max_abs_err=4.530e-05  PASS
+  V0 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V1 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V2 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V3 squared_l2 M=1000 N=  13 K=128         max_abs_err=4.395e-05  PASS
+  V0 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V1 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V2 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V3 squared_l2 M=  50 N=  77 K=100         max_abs_err=2.608e-05  PASS
+  V0 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+  V1 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+  V2 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+  V3 squared_l2 M=   1 N=   1 K=128         max_abs_err=2.431e-05  PASS
+ALL TESTS PASSED
+<end of output>
+Test time =   0.53 sec
+----------------------------------------------------------
+Test Passed.
+"gemm_test_no_avx2" end time: Nov 28 23:21 WIB
+"gemm_test_no_avx2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: matcher_test
+3/6 Test: matcher_test
+Command: "/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/matcher_test"
+Directory: /mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl
+"matcher_test" start time: Nov 28 23:21 WIB
+Output:
+----------------------------------------------------------
+matcher_test (Checkpoint 2, custom GEMM vs BFMatcher)
+AVX2 supported: yes
+reference (BFMatcher) matches = 2953
+  V0: matches=2953  recall=100.00% (2953/2953)  precision=100.00%
+  V1: matches=2953  recall=100.00% (2953/2953)  precision=100.00%
+  V2: matches=2953  recall=100.00% (2953/2953)  precision=100.00%
+  V3: matches=2953  recall=100.00% (2953/2953)  precision=100.00%
+MATCHER TEST PASSED
+<end of output>
+Test time =   3.75 sec
+----------------------------------------------------------
+Test Passed.
+"matcher_test" end time: Nov 28 23:22 WIB
+"matcher_test" time elapsed: 00:00:03
+----------------------------------------------------------
+
+4/6 Testing: stitch_test
+4/6 Test: stitch_test
+Command: "/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/stitch_test"
+Directory: /mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl
+"stitch_test" start time: Nov 28 23:22 WIB
+Output:
+----------------------------------------------------------
+stitch_test (static pair vs ground truth)
+[BFMatcher] featuresA=4073 featuresB=4008 matches=2953 inliers=2894 reprojErr=0.008px
+  H translation = (300.00, 0.00)  expected (300, 0)
+  panorama size = 1001 x 701 (expected 1000 x 700, +-1)
+  mean |pano - ground truth| = 0.01 gray levels (limit 3.0)
+[GEMM V3] featuresA=4073 featuresB=4008 matches=2953 inliers=2894 reprojErr=0.008px
+  H translation = (300.00, 0.00)  expected (300, 0)
+  panorama size = 1001 x 701 (expected 1000 x 700, +-1)
+  mean |pano - ground truth| = 0.01 gray levels (limit 3.0)
+STITCH TEST PASSED
+<end of output>
+Test time =   0.69 sec
+----------------------------------------------------------
+Test Passed.
+"stitch_test" end time: Nov 28 23:22 WIB
+"stitch_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: mosaic_test
+5/6 Test: mosaic_test
+Command: "/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/mosaic_test"
+Directory: /mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl
+"mosaic_test" start time: Nov 28 23:22 WIB
+Output:
+----------------------------------------------------------
+mosaic_test (4 photos with rotation + perspective vs ground truth)
+  photo 0: reference  feat=6537 match=0 inl=0 err=-1.000px  corner_err=0.00px
+  photo 1: added      feat=8511 match=2652 inl=2572 err=0.131px  corner_err=0.04px
+  photo 2: added      feat=8369 match=2813 inl=2748 err=0.122px  corner_err=0.05px
+  photo 3: added      feat=7209 match=3058 inl=2988 err=0.118px  corner_err=0.07px
+  mosaic 1944x655 (oracle 1944x655), covered 93.5%
+  mean |mosaic - truth| = 7.31, oracle = 7.29 (limit oracle + 0.5)
+MOSAIC TEST PASSED
+<end of output>
+Test time =   2.37 sec
+----------------------------------------------------------
+Test Passed.
+"mosaic_test" end time: Nov 28 23:22 WIB
+"mosaic_test" time elapsed: 00:00:02
+----------------------------------------------------------
+
+6/6 Testing: photo_source_test
+6/6 Test: photo_source_test
+Command: "/mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl/photo_source_test"
+Directory: /mnt/c/Users/Donny/Documents/Stitching/camera-stiching/UAV-Live-Stitching/build-wsl
+"photo_source_test" start time: Nov 28 23:22 WIB
+Output:
+----------------------------------------------------------
+[phone2] duplicate ignored: IMG_2 (1).jpg
+[phone1] cannot decode broken.jpg
+[source] camera "X Alpha" -> phone1
+[source] camera "Y Beta" -> phone2
+photo_source_test
+  queue: capacity 2, push 3 -> oldest (seq 1) dropped            PASS
+  exif LE: make + model                                          PASS
+  exif LE: capture time with offset + subsec                     PASS
+  exif BE: model already contains make                           PASS
+  exif BE: capture time (local, no offset)                       PASS
+  exif: plain JPEG without EXIF -> not found                     PASS
+  test JPEG with injected EXIF still decodes                     PASS
+  watch: start                                                   PASS
+  watch: both phones' photos picked up after writes complete     PASS
+  watch: duplicate detected                                      PASS
+  watch: corrupt file counted (after 2 s grace)                  PASS
+  watch: pre-existing file ignored, partial write not counted as corrupt PASS
+  watch: status has camera + thumbnail                           PASS
+  watch: popped in capture-time order (phone2 first)             PASS
+  watch: capture time read, image downscaled to max width        PASS
+  watch: timeline detected <= ready                              PASS
+  watch: nothing else queued                                     PASS
+  shared: start (creates the folder)                             PASS
+  shared: first camera -> phone1                                 PASS
+  shared: second camera -> phone2, first camera stays phone1     PASS
+  playback: start                                                PASS
+  playback: 3 photos delivered, then finished                    PASS
+  playback: schedule order p1@0.0, p2@0.1, p1@0.3                PASS
+  playback: interval respected (~0.3 s)                          PASS
+PHOTO SOURCE TEST PASSED
+<end of output>
+Test time =   3.16 sec
+----------------------------------------------------------
+Test Passed.
+"photo_source_test" end time: Nov 28 23:22 WIB
+"photo_source_test" time elapsed: 00:00:03
+----------------------------------------------------------
+
+End testing: Nov 28 23:22 WIB

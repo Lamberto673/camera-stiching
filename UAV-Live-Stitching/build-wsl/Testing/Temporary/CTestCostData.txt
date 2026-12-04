@@ -1,0 +1,7 @@
+gemm_test 5 0.0930343
+gemm_test_no_avx2 5 0.10522
+matcher_test 4 0.936437
+stitch_test 4 0.172798
+mosaic_test 4 0.59249
+photo_source_test 4 0.789077
+---

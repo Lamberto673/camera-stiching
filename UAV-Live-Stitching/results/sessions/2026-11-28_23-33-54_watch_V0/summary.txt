@@ -1,0 +1,8 @@
+=== summary (watch, 58.6 s) ===
+Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, version V0, matcher gemm, 6 threads, sift_features 2000, max_width 1600
+phone1 (samsung SM-G996B)       received 1  queued-for-processing 1  corrupt 0  duplicate 0  dropped(queue full) 0  STALE
+phone2                          received 1  queued-for-processing 1  corrupt 0  duplicate 0  dropped(queue full) 0  STALE
+processed 2: 1 added to mosaic, 1 skipped (no alignment)
+median ms: acquire 1522 | queue 6 | process 457 | e2e arrival->mosaic 1985 | capture->mosaic 16570
+real-time, per-photo model: lambda = 1.00 photos/s -> Tmax = 1000 ms; median process 457 ms -> MET
+CSV: results/sessions/2026-11-28_23-33-54_watch_V0/photos.csv  mosaic: results/sessions/2026-11-28_23-33-54_watch_V0/mosaic.jpg
